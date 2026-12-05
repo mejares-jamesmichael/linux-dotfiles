@@ -18,11 +18,13 @@ source "$OMARCHY_PATH/default/bash/rc"
 
 # Alias
 alias cls='clear'
+alias kf='keifu'
 alias lg='lazygit'
 alias spotfy='spotify_player' 
 alias op='opencode'
 alias cdx='codex'
-alias crh='crush'
+alias klo='kilo'
+alias kr='kiro-cli'
 alias cop='copilot'
 alias af='anifetch -w 40 -H 22 -ca "--symbols block" "$HOME/Pictures/GIF/kamen-rider-zeztz-kamen-rider.gif"'
 
