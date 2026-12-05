@@ -103,3 +103,6 @@ delivery = "herdr"
 
 [experimental]
 kitty_graphics = true
+
+[update]
+version_check = false
